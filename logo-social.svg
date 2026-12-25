@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+<title id="title">Al Tawfik Dental Clinic social logo</title><desc id="desc">White square social-media logo with a deep teal circular frame, teal tooth and burgundy arrow.</desc>
+<rect width="1080" height="1080" fill="#fff"/>
+<circle cx="540" cy="540" r="492" fill="#fff" stroke="#173D37" stroke-width="22"/>
+<circle cx="540" cy="540" r="466" fill="none" stroke="#F0F7F5" stroke-width="9"/>
+<g transform="translate(300 150)">
+<path d="M240 42C180 8 99 35 92 122c-6 65 30 111 47 174 12 42 32 47 50 8 17-39 20-103 48-103s31 64 48 103c18 39 38 34 50-8 17-63 53-109 47-174-7-87-88-114-148-80-17 10-34 10-51 0Z" fill="none" stroke="#173D37" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 260C118 210 256 142 506 94" fill="none" stroke="#914A59" stroke-width="26" stroke-linecap="round"/>
+<path d="m474 45 89 42-76 65Z" fill="#914A59"/>
+<path d="M103 112c9-40 40-59 73-56" fill="none" stroke="#F0F7F5" stroke-width="13" stroke-linecap="round"/>
+</g>
+<g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" fill="#173D37">
+<text x="540" y="690" font-size="52" letter-spacing="10">AL</text>
+<text x="540" y="790" font-size="112" font-weight="bold">Tawfik</text>
+</g>
+<text x="540" y="855" text-anchor="middle" fill="#914A59" font-family="Arial, sans-serif" font-size="39" letter-spacing="11">DENTAL CLINIC</text>
+<path d="M310 892H770" stroke="#F0F7F5" stroke-width="8" stroke-linecap="round"/>
+</svg>
