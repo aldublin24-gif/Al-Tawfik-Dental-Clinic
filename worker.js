@@ -11,7 +11,9 @@ export default {
     const types = {
       "index.html": "text/html; charset=utf-8",
       "styles.css": "text/css; charset=utf-8",
-      "script.js": "text/javascript; charset=utf-8"
+      "script.js": "text/javascript; charset=utf-8",
+      "logo-horizontal.svg": "image/svg+xml; charset=utf-8",
+      "logo-social.svg": "image/svg+xml; charset=utf-8"
     };
 
     if (!Object.prototype.hasOwnProperty.call(types, path)) {
