@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-labelledby="title desc">
+<title id="title">Al Tawfik Dental Clinic</title><desc id="desc">Deep teal tooth mark crossed by a burgundy forward arrow, beside the Al Tawfik Dental Clinic wordmark.</desc>
+<rect width="760" height="220" fill="#fff"/>
+<g transform="translate(8 14)">
+<path d="M126 28C91 8 43 23 39 75c-3 39 18 66 28 103 7 25 19 28 30 5 10-23 12-61 29-61s19 38 29 61c11 23 23 20 30-5 10-37 31-64 28-103-4-52-52-67-87-47-10 6-20 6-30 0Z" fill="none" stroke="#173D37" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 143C86 111 166 70 319 44" fill="none" stroke="#914A59" stroke-width="14" stroke-linecap="round"/>
+<path d="m297 18 53 22-45 39Z" fill="#914A59"/>
+<path d="M48 73c5-24 24-35 43-33" fill="none" stroke="#F0F7F5" stroke-width="7" stroke-linecap="round"/>
+</g>
+<path d="M370 40V184" stroke="#DCEBE7" stroke-width="2"/>
+<g fill="#173D37" font-family="Georgia, 'Times New Roman', serif">
+<text x="408" y="65" font-size="31" letter-spacing="5">AL</text>
+<text x="405" y="133" font-size="75" font-weight="bold">Tawfik</text>
+</g>
+<text x="409" y="174" fill="#914A59" font-family="Arial, sans-serif" font-size="25" letter-spacing="7">DENTAL CLINIC</text>
+</svg>
