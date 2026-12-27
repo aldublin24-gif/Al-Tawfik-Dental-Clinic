@@ -13,7 +13,9 @@ export default {
       "styles.css": "text/css; charset=utf-8",
       "script.js": "text/javascript; charset=utf-8",
       "logo-horizontal.svg": "image/svg+xml; charset=utf-8",
-      "logo-social.svg": "image/svg+xml; charset=utf-8"
+      "logo-social.svg": "image/svg+xml; charset=utf-8",
+      "logo-horizontal.webp": "image/webp",
+      "logo-social-white.webp": "image/webp"
     };
 
     if (!Object.prototype.hasOwnProperty.call(types, path)) {
