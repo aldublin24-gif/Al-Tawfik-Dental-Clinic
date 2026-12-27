@@ -16,3 +16,35 @@
 .footer-brand .brand-mark{background:#0F3D39}
 @media(max-width:850px){.brand-logo{width:280px;max-height:76px}}
 @media(max-width:650px){.brand-logo{width:178px;max-height:58px}.brand{gap:0}.site-header{height:78px}}
+
+
+/* Subtle, accessible motion system */
+@keyframes heroTextIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes heroArtIn{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes gentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+@keyframes orbitDrift{from{transform:rotate(-24deg)}to{transform:rotate(336deg)}}
+@keyframes orbitDriftTwo{from{transform:rotate(35deg)}to{transform:rotate(-325deg)}}
+@keyframes softPulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes buttonShine{0%{background-position:120% 0}100%{background-position:-120% 0}}
+.hero-content{animation:heroTextIn .8s cubic-bezier(.2,.7,.2,1) both}
+.hero-art{animation:heroArtIn 1s .12s cubic-bezier(.2,.7,.2,1) both}
+.tooth-card{animation:gentleFloat 6s ease-in-out 1.1s infinite}
+.orbit-one{animation:orbitDrift 38s linear infinite}
+.orbit-two{animation:orbitDriftTwo 46s linear infinite}
+.tooth-spark{animation:softPulse 3.2s ease-in-out infinite}
+.spark-two{animation-delay:1.1s}
+.button{background-image:linear-gradient(110deg,transparent 35%,#ffffff20 50%,transparent 65%);background-size:240% 100%;background-position:120% 0}
+.button:hover{background-position:-120% 0;transition:background-position .65s ease,transform .2s,background-color .2s}
+.desktop-nav a{position:relative}
+.desktop-nav a:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--burgundy);transform:scaleX(0);transform-origin:center;transition:transform .25s ease}
+.desktop-nav a:hover:after{transform:scaleX(1)}
+.js-motion .reveal-on-scroll{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js-motion .reveal-on-scroll.is-visible{opacity:1;transform:translateY(0)}
+.care-card:nth-child(2){transition-delay:.12s}
+.care-card:nth-child(3){transition-delay:.24s}
+.promo-card{transition:transform .35s ease,box-shadow .35s ease}
+.promo-card:hover{transform:translateY(-6px);box-shadow:0 20px 42px #173d3718}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .js-motion .reveal-on-scroll{opacity:1!important;transform:none!important}
+}
